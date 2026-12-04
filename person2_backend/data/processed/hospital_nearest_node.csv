@@ -1,0 +1,13 @@
+hospital_id,hospital_name,latitude,longitude,nearest_graph_node,distance_m_to_node
+HOSP-001,Lilavati Hospital and Research Centre,19.0509500,72.8292500,13507156239,13.5
+HOSP-002,Dr. Balabhai Nanavati Max Super Speciality Hospital,19.0957860,72.8399860,10199132173,10.8
+HOSP-003,Kokilaben Dhirubhai Ambani Hospital,19.1310500,72.8250530,11290154901,32.6
+HOSP-004,P. D. Hinduja Hospital and Medical Research Centre,19.0332050,72.8386050,1289162855,14.7
+HOSP-005,Jaslok Hospital and Research Centre,18.9716220,72.8097300,7428726368,11.4
+HOSP-006,Saifee Hospital,18.9524930,72.8181770,11036724764,29.2
+HOSP-007,Bombay Hospital and Medical Research Centre,18.9410000,72.8280000,7345775416,36.5
+HOSP-008,St. George Hospital,18.9403850,72.8378130,13736748993,23.2
+HOSP-009,Kasturba Hospital for Infectious Diseases,18.9840990,72.8297830,13806567318,16.6
+HOSP-010,Tata Memorial Hospital,19.0048610,72.8432350,13754265351,9.5
+HOSP-011,D. Y. Patil Hospital and Research Centre,19.0415923,73.0221769,9632889108,4.9
+HOSP-012,Umrao Hospitals,19.2842720,72.8622600,12086855772,22.7
