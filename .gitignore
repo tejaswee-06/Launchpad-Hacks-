@@ -1,0 +1,36 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Raw / downloaded GIS data - do not commit
+person2_backend/data/raw/
+person2_backend/data/cache/
+
+# Large GIS source files
+*.pbf
+*.osm
+*.geojson
+*.geojson.json
+
+# Git LFS - road graph is tracked separately
+# *.pkl is intentionally NOT ignored
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+person1_backend/logs/
